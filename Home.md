@@ -1,1 +1,1 @@
-Welcome to the HEU_Deep_Learning_Group wiki!
+这里是HEU_Deep_Learning小组的wiki，主要写一些DL、ML相关的内容，本内容由HEU_Deep_Learning小组成员操刀，共享此内容需要遵守MIT license。
